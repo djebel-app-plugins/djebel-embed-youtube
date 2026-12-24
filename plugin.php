@@ -1,21 +1,21 @@
 <?php
 /*
-plugin_name: Djebel Embed YouTube
-plugin_uri: https://djebel.com/plugins/djebel-embed-youtube
-description: Converts standalone YouTube links in rendered Markdown into privacy-enhanced responsive embeds.
-version: 1.0.0
-load_priority: 20
-tags: youtube, embed, video, markdown
-stable_version: 1.0.0
-min_php_ver: 7.4
-min_dj_app_ver: 1.0.0
-tested_with_dj_app_ver: 1.0.0
-author_name: Svetoslav Marinov (Slavi)
-company_name: Orbisius
-author_uri: https://orbisius.com
-text_domain: djebel-plugin-embed-youtube
-license: gpl2
-requires: djebel-markdown
+dj_plugin_name: Djebel Embed YouTube
+dj_plugin_uri: https://djebel.com/plugins/djebel-embed-youtube
+dj_description: Converts standalone YouTube links in rendered Markdown into privacy-enhanced responsive embeds.
+dj_version: 1.0.0
+dj_load_priority: 20
+dj_tags: youtube, embed, video, markdown
+dj_stable_version: 1.0.0
+dj_min_php_ver: 7.4
+dj_min_dj_app_ver: 1.0.0
+dj_tested_with_dj_app_ver: 1.0.0
+dj_author_name: Svetoslav Marinov (Slavi)
+dj_company_name: Orbisius
+dj_author_uri: https://orbisius.com
+dj_text_domain: djebel-plugin-embed-youtube
+dj_license: gpl2
+dj_requires: djebel-markdown
 */
 
 $obj = Djebel_Plugin_Embed_Youtube::getInstance();
